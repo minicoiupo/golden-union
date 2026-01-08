@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Golden Union | Elite International Marriage Agency</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Elite international matchmaking for serious relationships. Verified profiles, confidentiality, premium service.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--gold:#c9a24d;
+--dark:#0b0b0b;
+--card:#151515;
+--text:#ddd;
+--muted:#777;
+}
+
+*{box-sizing:border-box;scroll-behavior:smooth}
+
+body{
+margin:0;
+font-family:'Montserrat',sans-serif;
+background:var(--dark);
+color:var(--text);
+line-height:1.6;
+}
+
+header{
+min-height:100vh;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url("https://images.unsplash.com/photo-1517841905240-472988babdf9") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+header h1{
+font-family:'Playfair Display',serif;
+font-size:60px;
+color:var(--gold);
+margin-bottom:20px;
+}
+
+header p{
+max-width:760px;
+font-size:19px;
+color:#eee;
+margin:auto;
+}
+
+header button{
+margin-top:40px;
+padding:16px 46px;
+background:var(--gold);
+border:none;
+border-radius:50px;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+header button:hover{
+background:#e1b861;
+transform:translateY(-3px);
+}
+
+section{
+padding:90px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+h2{
+text-align:center;
+font-family:'Playfair Display',serif;
+font-size:40px;
+color:var(--gold);
+margin-bottom:60px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:40px;
+}
+
+.card{
+background:var(--card);
+padding:40px 30px;
+border-radius:16px;
+border:1px solid rgba(201,162,77,.25);
+transition:.4s;
+opacity:0;
+transform:translateY(30px);
+}
+
+.card.show{
+opacity:1;
+transform:none;
+}
+
+.card:hover{
+box-shadow:0 20px 40px rgba(201,162,77,.15);
+}
+
+.card h3{
+font-family:'Playfair Display',serif;
+color:var(--gold);
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:40px;
+text-align:center;
+}
+
+.stats div{
+opacity:0;
+transform:translateY(30px);
+transition:.6s;
+}
+
+.stats div.show{
+opacity:1;
+transform:none;
+}
+
+.stats span{
+font-size:34px;
+color:var(--gold);
+font-family:'Playfair Display',serif;
+}
+
+.couples{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.couples img{
+width:100%;
+height:340px;
+object-fit:cover;
+border-radius:20px;
+border:1px solid rgba(201,162,77,.3);
+transition:.4s;
+}
+
+.couples img:hover{
+transform:scale(1.04);
+box-shadow:0 20px 40px rgba(201,162,77,.2);
+}
+
+.contact{
+max-width:620px;
+margin:auto;
+background:var(--card);
+padding:50px;
+border-radius:20px;
+border:1px solid rgba(201,162,77,.35);
+}
+
+input,textarea{
+width:100%;
+background:#0d0d0d;
+border:1px solid #333;
+padding:14px;
+margin-bottom:18px;
+color:white;
+border-radius:8px;
+}
+
+.submit{
+width:100%;
+padding:16px;
+background:var(--gold);
+border:none;
+border-radius:50px;
+cursor:pointer;
+}
+
+footer{
+background:#050505;
+text-align:center;
+padding:40px;
+color:var(--muted);
+font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+<h1>Golden Union</h1>
+<p>Elite international marriage agency for serious relationships.</p>
+<button onclick="document.getElementById('contact').scrollIntoView()">Begin Your Private Matchmaking Journey</button>
+</div>
+</header>
+
+<section>
+<h2>Why Choose Golden Union</h2>
+<div class="grid">
+<div class="card"><h3>Elite Matchmaking</h3><p>Personal selection based on values and goals.</p></div>
+<div class="card"><h3>Verified Profiles</h3><p>Every client is manually verified.</p></div>
+<div class="card"><h3>Absolute Privacy</h3><p>Confidential service for private individuals.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Our Experience</h2>
+<div class="stats">
+<div><span>15+</span><p>Years Experience</p></div>
+<div><span>500+</span><p>Happy Couples</p></div>
+<div><span>100%</span><p>Real Profiles</p></div>
+</div>
+</section>
+
+<section>
+<h2>Happy Couples</h2>
+<div class="couples">
+<img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e">
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1">
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc">
+</div>
+</section>
+
+<section>
+<h2>Client Success Stories</h2>
+<div class="grid">
+<div class="card"><p>“Golden Union delivered exceptional care and discretion.”</p><strong>— Michael R., USA</strong></div>
+<div class="card"><p>“We met through Golden Union and are now engaged.”</p><strong>— Andreas & Olena</strong></div>
+<div class="card"><p>“True elite matchmaking without fake profiles.”</p><strong>— James L., UK</strong></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Private Contact</h2>
+<div class="contact">
+<form action="https://formsubmit.co/flaffigoso@gmail.com" method="POST">
+<input type="hidden" name="_captcha" value="false">
+<input type="text" name="name" placeholder="Full Name" required>
+<input type="email" name="email" placeholder="Email Address" required>
+<textarea name="message" placeholder="Tell us about yourself" required></textarea>
+<button class="submit">Submit Confidential Request</button>
+</form>
+</div>
+</section>
+
+<footer>
+© 2026 Golden Union. All rights reserved.<br><br>
+<span style="font-size:12px;">
+Україна, м. Київ,<br>
+вул. Героїв полку "Азов", 12
+</span>
+</footer>
+
+<script>
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')})
+});
+document.querySelectorAll('.card,.stats div').forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
